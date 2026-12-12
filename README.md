@@ -46,7 +46,8 @@ go test ./...                # or pytest, npm test, tofu, kubectl: whatever your
 **Container image** (also at `docker.io/groundfog/groundfog`):
 
 ```sh
-docker run -d --name groundfog -p 4562:4562 -p 4443:4443 -p 8085:8085 ghcr.io/groundfog-dev/groundfog:0
+docker run -d --name groundfog -p 4562:4562 -p 4443:4443 -p 8085:8085 \
+  -v groundfog:/data ghcr.io/groundfog-dev/groundfog:0
 docker exec groundfog /groundfog status
 ```
 
